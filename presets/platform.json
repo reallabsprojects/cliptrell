@@ -1,0 +1,11 @@
+{
+  "_note": "Delivery targets are editable defaults, not platform guarantees; check each platform's current rules.",
+  "instagram_reels": {"aspect": "9:16", "lufs": -14, "safe": {"top": 0.12, "bottom": 0.22, "side": 0.07}},
+  "youtube_shorts": {"aspect": "9:16", "lufs": -14, "safe": {"top": 0.10, "bottom": 0.22, "side": 0.07}},
+  "tiktok": {"aspect": "9:16", "lufs": -14, "safe": {"top": 0.12, "bottom": 0.24, "side": 0.09}},
+  "youtube": {"aspect": "16:9", "lufs": -14, "safe": {"top": 0.07, "bottom": 0.08, "side": 0.05}},
+  "linkedin": {"aspect": "4:5", "lufs": -16, "safe": {"top": 0.08, "bottom": 0.12, "side": 0.06}},
+  "square": {"aspect": "1:1", "lufs": -14, "safe": {"top": 0.08, "bottom": 0.10, "side": 0.06}},
+  "podcast": {"aspect": "16:9", "lufs": -16, "safe": {"top": 0.07, "bottom": 0.08, "side": 0.05}},
+  "broadcast": {"aspect": "16:9", "lufs": -23, "safe": {"top": 0.05, "bottom": 0.10, "side": 0.05}}
+}

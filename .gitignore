@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vep-cache/
+*.partial*
+*.mp4
+*.wav
+*.flac
+*.mkv
+*.mov
+out/
+.env
+.env.*
+*.onnx
+*.tar.bz2

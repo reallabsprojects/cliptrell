@@ -1,0 +1,8 @@
+{
+  "style_id": 6,
+  "input": "raw/clip.mp4",
+  "output": "out/clip_captions.mp4",
+  "captions": "captions/corrected.json",
+  "caption_highlight": true,
+  "params": { "punch": 0.08, "denoise": true }
+}

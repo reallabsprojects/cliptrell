@@ -1,0 +1,24 @@
+{
+  "color": {
+    "warm": {"filters": "colorbalance=rm=0.06:bm=-0.06:rh=0.03,eq=saturation=1.06"},
+    "cool": {"filters": "colorbalance=rm=-0.05:bm=0.07:bs=0.04,eq=saturation=0.98"},
+    "teal_orange": {"filters": "colorbalance=rs=-0.07:bs=0.08:rh=0.07:bh=-0.08,eq=saturation=1.1"},
+    "mono": {"filters": "hue=s=0,eq=contrast=1.12"},
+    "faded": {"filters": "curves=all='0/0.05 0.5/0.52 1/0.95',eq=saturation=0.82"},
+    "punchy": {"filters": "eq=contrast=1.14:saturation=1.24,unsharp=5:5:0.4"}
+  },
+  "motion": {
+    "drift": {"z": "1.04+0.02*sin(2*PI*T/9)", "cx": "0.5+0.012*sin(2*PI*T/7)"},
+    "push": {"z": "1.001+0.012*min(T,10)"},
+    "breathe": {"z": "1.02+0.015*sin(2*PI*T/4)"},
+    "handheld": {"z": "1.05", "cx": "0.5+0.006*sin(T*7.3)+0.004*sin(T*13.1)", "cy": "0.5+0.005*sin(T*9.7)"}
+  },
+  "sound": {
+    "dialogue": {"denoise": true, "deess": true, "loudness_i": -14, "filters": []},
+    "podcast": {"denoise": true, "loudness_i": -16, "filters": []},
+    "natural": {"denoise": false, "filters": []},
+    "warm": {"filters": ["bass=g=3:f=120", "treble=g=-2:f=7000"]},
+    "bright": {"filters": ["treble=g=3:f=5000"]},
+    "broadcast": {"loudness_i": -23, "filters": []}
+  }
+}

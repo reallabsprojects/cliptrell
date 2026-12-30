@@ -1,0 +1,2 @@
+# Contributing
+Use small focused changes, synthetic or rights-cleared fixtures, and a clear reproducer. Run `python -m unittest discover -s tests -v` against an isolated directory; no network or optional model downloads. Document compatibility and known limitations and do not overwrite original footage. Do not include credentials or identifiable media in issues. Code contributions are under MIT; do not copy brand marks into external projects.

@@ -1,0 +1,10 @@
+{
+  "aspect": "9:16",
+  "transition": { "type": "fade", "duration": 0.3 },
+  "captions": "captions/corrected.json",
+  "caption_preset": "hormozi",
+  "clips": [
+    { "src": "raw/a.mp4", "start": 2.0, "end": 6.5 },
+    { "src": "raw/a.mp4", "start": 9.0, "end": 14.0, "zoom": 1.12 }
+  ]
+}

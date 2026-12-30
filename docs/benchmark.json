@@ -1,0 +1,17 @@
+{
+ "machine": "Linux x86_64, 1 CPU",
+ "clip_seconds": 9,
+ "baseline": {
+  "first": 12.86,
+  "repeat": 13.76
+ },
+ "current": {
+  "first": 13.95,
+  "repeat": 3.08,
+  "peak_rss_mb": 110.6,
+  "repeat_cache_hits": 2,
+  "qa": "issues"
+ },
+ "repeat_time_saved_pct": 77.6,
+ "first_run_change_pct": 8.5
+}

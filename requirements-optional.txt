@@ -1,0 +1,7 @@
+# all optional; install only what you need, after the user agrees
+opencv-python-headless>=4.8,<5   # face following
+numpy>=1.24
+onnxruntime>=1.17                # subject mask and depth models
+sherpa-onnx>=1.11                # local speech recognition
+faster-whisper>=1.1              # alternative speech backend
+opentimelineio>=0.17             # timeline export

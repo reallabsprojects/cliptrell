@@ -1,0 +1,11 @@
+V3 outer paths: M12 26H68L20 74H12L6 68V32Z / M88 74H32L80 26H88L94 32V68Z
+V4 exact equivalent polygon outer coordinates; only counters added.
+Bounding rectangle 88x48; outer corner chamfers present as V3.
+45 degree cut x+y=94,106; perpendicular gap 8.485281 units.
+Equal base-half area 1788.0 each; equal net-area 1608.0 each.
+Counters entirely inside and disjoint. Central cut unaffected. Rotation verified 180 degrees.
+Palette #EFE8DD #76ABAE #303841 #FF5722.
+ClipTrell V4 symbol, private preview, not a public-release asset.
+373c62ccf78076d7e511bea2b154d23ff4f63f14ae2336ae398d197fb27166a7  ../brand-v3/cliptrell-mark.svg
+
+ClipTrell rebrand: exact SVG paths/fill preserved; transparent PNG byte-identical. See private geometry-verification.json.
