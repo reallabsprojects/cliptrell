@@ -81,7 +81,7 @@ def main() -> int:
     p.add_argument("--input", default="raw/clip.mp4")
     p.add_argument("--output", default="out/rendered.mp4")
     p.add_argument("--sheets", type=Path, help="folder for contact sheets of the references")
-    p.add_argument("--overwrite", action="store_true")
+    p.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     a = p.parse_args()
     if not a.ref and not a.notes:
         raise UserError("give --ref files and/or --notes")

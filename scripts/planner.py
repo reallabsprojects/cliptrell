@@ -172,7 +172,7 @@ def main() -> int:
     p.add_argument("--preset", type=int)
     p.add_argument("--caption-style", type=int)
     p.add_argument("--brand", type=Path, help="brand kit JSON")
-    p.add_argument("--overwrite", action="store_true")
+    p.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     a = p.parse_args()
     protected = [v for v in (a.source, a.transcript, a.decisions, a.brand) if v]
     guard_output(a.out, protected, a.overwrite)

@@ -19,7 +19,7 @@ $V captions apply out.mp4 subs.srt --style 5 --out captioned.mp4
 
 Models (optional): `$V models list`, then `$V models download matte --yes` after agreeing to size and licence.
 
-سوال‌های رایج: صورت درست در کادر نیست → `--set` لازم نیست، `focus_x` بدهید (۰ تا ۱). متن فارسی را همیشه بازبینی کنید. خروجی قبلی بازنویسی نمی‌شود مگر با `--overwrite`.
+سوال‌های رایج: صورت درست در کادر نیست → `--set` لازم نیست، `focus_x` بدهید (۰ تا ۱). متن فارسی را همیشه بازبینی کنید. خروجی قبلی حتی با `--overwrite` بازنویسی نمی‌شود؛ نام فایل جدید انتخاب کنید.
 
 ### RC4 safe output scope
 Use only a trusted project directory you control, not a shared/malicious concurrently mutable directory. The output guard rejects known links/reparse points and detects identity changes during staging. All outputs are immutable, even with --overwrite. Use a new filename. It is not an operating-system sandbox. Trend catalogs are immutable snapshots; adding to an existing catalog requires --out with a NEW path. Maximum 1 MiB, 500 rows, 2048 characters each field. Existing catalog and concurrent results remain untouched; list/validate require a real existing catalog.

@@ -83,7 +83,7 @@ def main() -> int:
     p.add_argument("--set", action="append", default=[], metavar="NAME=VALUE", help="style setting (repeatable)")
     p.add_argument("--preview-seconds", type=float, help="render only the first N seconds")
     p.add_argument("--dry-run", "--plan-only", action="store_true", dest="dry_run")
-    p.add_argument("--overwrite", action="store_true", help="only after the user approved replacing the output")
+    p.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     p.add_argument("--list", action="store_true")
     p.add_argument("--describe", type=int, metavar="N", help="show a style's settings")
     p.add_argument("--emit-reference", action="store_true")

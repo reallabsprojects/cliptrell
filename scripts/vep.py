@@ -66,7 +66,7 @@ def main() -> int:
     p.add_argument("--intensity", choices=["clean", "dynamic", "high"])
     p.add_argument("--proxy", type=float, help="preview scale (preview default 0.33)")
     p.add_argument("--json", action="store_true", help="machine-readable output")
-    p.add_argument("--overwrite", action="store_true")
+    p.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     a = p.parse_args()
     show = lambda data: print(json.dumps(data, ensure_ascii=False, indent=None if a.json else 1))
     if a.command == "doctor":

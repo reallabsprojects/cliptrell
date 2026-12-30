@@ -501,7 +501,7 @@ def main() -> int:
     a_.add_argument("--lang", choices=["auto", "fa", "en", "bilingual"], default="auto")
     a_.add_argument("--digits", choices=["keep", "fa", "en"], default="keep")
     a_.add_argument("--brand", type=Path)
-    a_.add_argument("--overwrite", action="store_true")
+    a_.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     t = sub.add_parser("template")
     t.add_argument("captions", type=Path)
     t.add_argument("--lang", choices=["fa", "en"], default="en")

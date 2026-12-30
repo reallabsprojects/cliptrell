@@ -103,7 +103,7 @@ def main() -> int:
     p.add_argument("--model", default="small", help="base or small (local), or any faster-whisper size")
     p.add_argument("--backend", choices=["auto", "sherpa", "faster-whisper"], default="auto")
     p.add_argument("--names", default="", help="names and terms to expect (faster-whisper only)")
-    p.add_argument("--overwrite", action="store_true")
+    p.add_argument("--overwrite", action="store_true", help="deprecated compatibility flag; existing outputs are never replaced")
     a = p.parse_args()
     if not a.input.is_file():
         raise UserError(f"not found: {a.input}")
