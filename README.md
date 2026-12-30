@@ -6,6 +6,10 @@
 
 [فارسی](README.fa.md) · [Quickstart](docs/QUICKSTART.md) · [Readiness](docs/READINESS.md) · [Security](SECURITY.md)
 
+[Project website](https://reallabsprojects.github.io/cliptrell/) · [Exact RC6 source release and checksum](https://github.com/reallabsprojects/cliptrell/releases/tag/v2.0.0-rc.6)
+
+The release manifest and QA apply to the immutable RC6 tag; this main-branch README adds the project website link.
+
 ![Synthetic original footage processed with the local caption pipeline](docs/brand/ClipTrell-Launch.gif)
 
 [Approved V4 symbol identity](docs/brand/ClipTrell-Identity.png) · [Geometry evidence](docs/brand/ClipTrell-Symbol-Geometry.png) · [Release checklist](docs/RELEASE_CHECKLIST.md)
