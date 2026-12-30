@@ -24,4 +24,8 @@
 | G09.02 | PASS scoped: actual core CLI flow, source and prior output preserved, cache reuse with fresh name. |
 | G10.01 / G10.03 | Scoped checklist and actual evidence; unqualified environments, models and broader production controls remain explicitly open. |
 
-Open P1/P2 preview work: mobile README render, broader lint/coverage/SBOM/dependency audits, security/branch policy settings subject to owner approval, external testers, Discussions/labels, website and Linktree, macOS/actual agent host activation, real speech/long media/editor/accessibility. No unsupported claim; review at 24/72 hours after public release.
+Open P1/P2 preview work: mobile README render, broader lint/coverage/SBOM/dependency audits, security/branch policy settings subject to owner approval, external testers, community discussion participation and external feedback, macOS/actual agent host activation, real speech/long media/editor/accessibility. No unsupported claim; review at 24/72 hours after public release.
+
+## Post-publication update - 2026-12-30
+
+Public RC6 source archive and SHA-256 file were independently downloaded and verified; tagged commit 11cf9b05041de0d04c5aea30296f573960c47bbe remains immutable. The project site, README website link, Real Labs profile and Linktree, and repository Topics/Discussions are now live. Website desktop/mobile rendering and exact static assets were checked. Remaining macOS, optional-model, agent-host, production and broader security gates are unchanged.
