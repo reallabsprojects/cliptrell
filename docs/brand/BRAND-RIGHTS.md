@@ -6,4 +6,4 @@ ClipTrell is the new working display name. The stable technical skill identifier
 
 Space Grotesk wordmark vector outlines and DM Mono presentation labels are rendered artwork; no font binaries from these typefaces are distributed here. Bundled caption fonts retain their separate OFL terms. The launch GIF uses locally rendered captions over original synthetic, silent source footage; no music or third-party clips.
 
-Private candidate only; public release remains subject to the canonical review gates.
+The owner authorizes display of these assets in the official ClipTrell source-only prerelease. The marks remain reserved; no trademark legal clearance or redistribution permission for the brand is implied.

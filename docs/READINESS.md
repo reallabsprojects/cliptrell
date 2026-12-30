@@ -1,17 +1,13 @@
-# ClipTrell RC6 scoped regression and release status
+# ClipTrell v2.0.0-rc.6 — source-only CLI prerelease
 
-This is a candidate for a **local CLI prerelease**, not a production guarantee.
+## Verified scope
+- Native Windows Python 3.12 and project-local FFmpeg with libass/libx264: 49 cases, 46 passed, 3 skipped because the host could not create symlink fixtures; 26.030 seconds.
+- Local Linux RC6: 49/49 passed, including symlink fixtures, 54.645 seconds.
+- Hosted Ubuntu RC6 runtime: [workflow #1](https://github.com/reallabsprojects/cliptrell/actions/runs/52759841051), commit [4a1e8c0](https://github.com/reallabsprojects/cliptrell/commit/4a1e8c052c1d50c4863571073aa31e2ed4dbbb1b), Python 3.12.16 and FFmpeg 8.0.1. 49/49 passed in 40.896 seconds, doctor ok, required filters present. This release-readiness documentation revision does not change scripts, tests, assets, or workflow. Exact final release validation is linked in release notes.
+- Synthetic evidence: 20 rendered caption styles and 50 preset dry-run builders. No real speech-model accuracy, long/high-resolution footage, macOS/agent-host integration, production deployment, editor interoperability, or accessibility claims.
+- Breaking immutable outputs: legacy --overwrite accepted only for CLI compatibility; no existing output/source/sidecars are replaced. New filenames required, concurrent contenders preserved, verified stage cache read checks separated from write guard. Trusted local project dirs only, not shared/hostile mutable directories. Not a sandbox or broad security assurance.
+- Original authorized silent caption GIF: 56 frames, 720×405, 6.72 s; no private/raw test media, personal paths, internal prompts, keys, executable or model weights in the source package.
+- Four official caption font byte-pins verified in prior safety revisions; code MIT, brand reserved, separate SIL OFL fonts. Optional archive-model install/loading deliberately unavailable; formal trademark clearance not asserted.
 
-## Evidence
-- Windows Python 3.12, project-local FFmpeg with libass/libx264: 49 cases, 46 passed and 3 skipped because the host could not create symlink fixtures; 26.030 seconds. All 20 rendered caption styles and 50 preset builders tested with synthetic media.
-- Earlier exact RC5 Linux: 49/49 passed, including symlink cases. Exact RC6 Linux 49/49 passed (54.645 seconds), including symlink cases; hosted CI pending. No remote release published.
-- Immutable output behavior: legacy --overwrite accepted only for compatibility; existing target and sidecars are never replaced. Verified concurrent competing output, hardlink guards, source protection, cache resume to a new filename, and staged identity cleanup. Known symbolic links/reparse points rejected; trusted local project dirs required. Not an OS sandbox and not a guarantee against hostile directories with concurrent changes.
-- Local original silent synthetic caption GIF: 56 frames, 720×405, 6.72 s. No private/raw test footage or personal paths included in this candidate.
-- Four official caption font byte-pins verified in earlier RC3; code MIT, brand rights reserved, fonts separate SIL OFL. No model weights or FFmpeg executable bundled. Name searches preliminary only; legal trademark clearance not asserted.
-
-## Limitations / release gates
-- Optional archive-model installation/loading is deliberately disabled until verified safe extraction; other model execution and human speech accuracy not qualified. SRT-based local synthetic output only verified. Long/high-res real footage, editor interoperability, accessibility and macOS/host integration are not qualified.
-- Hosted CI, exact publication/tag and artifact read-back, canonical independent review remain open. Never infer full security or account approval from these tests.
-- Local raw QA logs, internal prompt history and private test/demo media are preserved separately, excluded.
-
-- Final local Linux RC6: 49/49 before documentation/CLI-help-only refresh; Windows 46/3 skips before same refresh. Exact hosted CI for corrected commit pending.
+## Release evidence
+Source-only archive and SHA-256, not a signed binary; final tag/commit and download checksum are verified in the release read-back. One manually dispatched minimal-permission CI job by design, with free included quota checked first; no automatic private Actions runs. The full canonical standard includes additional P1/P2 quality/community/website and host qualification tasks that are explicitly not completed by this limited preview.

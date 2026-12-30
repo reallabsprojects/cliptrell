@@ -8,7 +8,7 @@
 
 ![Synthetic original footage processed with the local caption pipeline](docs/brand/ClipTrell-Launch.gif)
 
-[Approved V4 symbol identity](docs/brand/ClipTrell-Identity.png) · [Geometry evidence](docs/brand/ClipTrell-Symbol-Geometry.png) · [Private release checklist](docs/RELEASE_CHECKLIST.md)
+[Approved V4 symbol identity](docs/brand/ClipTrell-Identity.png) · [Geometry evidence](docs/brand/ClipTrell-Symbol-Geometry.png) · [Release checklist](docs/RELEASE_CHECKLIST.md)
 
 ## What it offers
 - 50 editing presets and 20 Persian, English and bilingual caption styles. Some presets require optional local models, extra inputs or fallbacks.
@@ -34,7 +34,7 @@ python scripts/vep.py qa --input captioned.mp4
 
 Keep footage local. Archive-based Sherpa model download/loading is temporarily disabled until verified member extraction is complete. Optional models are not automatically downloaded by the faster-whisper backend; obtain separate consent before downloading any model or installing optional packages. Do not overwrite source material.
 
-The stable technical skill id and folder remain `video-edit-pro` for compatibility. The `video-edit-pro/` folder is structured according to [Agent Skills specification](https://agentskills.io/specification). Native Linux and Windows were tested in the preceding safety revision; live Claude/Codex installation and macOS validation are pending; use the CLI quickstart for the verified scope. **Private RC6 scoped candidate**, not production readiness. See [QA](docs/RELEASE-QA.md) and [known limitations](docs/READINESS.md).
+The stable technical skill id and folder remain `video-edit-pro` for compatibility. Extract the source archive into that folder, or clone with `git clone https://github.com/reallabsprojects/cliptrell.git video-edit-pro` for local CLI use. The `video-edit-pro/` folder is structured according to [Agent Skills specification](https://agentskills.io/specification). Native RC6 Linux and Windows CLI were tested; hosted Linux passed on the same runtime. Live Claude/Codex installation, optional-model quality and macOS are not qualified. **RC6 source-only prerelease**, not production readiness. See [QA](docs/RELEASE-QA.md) and [known limitations](docs/READINESS.md).
 
 ## Participate
 Report reproducible issues using a minimal synthetic fixture, without uploading private footage, credentials or unlicensed media. See [Contributing](CONTRIBUTING.md), [Roadmap](ROADMAP.md) and [third-party notices](THIRD_PARTY_NOTICES.md).

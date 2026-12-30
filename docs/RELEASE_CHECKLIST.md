@@ -1,13 +1,27 @@
-# RC6 scoped prerelease checklist
+# RC6 source-only prerelease — canonical P0 scope review
 
-- [x] Approved ClipTrell identity / unchanged V4 mark geometry / brand rights reserved.
-- [x] English/Persian README, Quickstart, issues, security, contributing, roadmap.
-- [x] Windows local exact RC6: 46 passed, 3 symlink-fixture skips. All 20 rendered caption styles and 50 preset builders tested.
-- [x] Immutable outputs, no replacement even with --overwrite, cache read-only checks separate.
-- [x] Four official caption font byte-pins verified; no redistributed model weights, media or binaries, except authorized synthetic GIF.
-- [x] Private raw logs, internal build prompt and test-only media excluded.
-- [ ] Exact RC6 Linux 49/49 (54.645 s), hosted CI, remote manifest/tag and prerelease read-back.
-- [ ] Independent legal naming clearance not asserted; independent safety review and 95-control review still pending. Trusted local-project scope only; not a hostile-dir sandbox.
-- [ ] Optional models, actual speech accuracy, macOS/agent host integration, editor/accessibility not qualified.
+[Real Labs standard v2 (95 controls)](https://github.com/reallabsprojects/reallabsprojects/blob/main/RELEASE_STANDARD_V2.md) · [QA evidence](RELEASE-QA.md)
 
-- Final local Linux RC6: 49/49 before documentation/CLI-help-only refresh; Windows 46/3 skips before same refresh. Exact hosted CI for corrected commit pending.
+**Scope:** local CLI source-only prerelease, trusted project directories. Not 95/95 production qualification. The following controls are assessed within this scope; post-release controls are executed at publication.
+
+| Control | Status and evidence |
+|---|---|
+| G01.07–08 | PASS scoped: actual synthetic outputs, 50 preset builders, 20 real caption render styles, clean hosted Linux CLI checkout/doctor/tests; native Windows test and skips disclosed. |
+| G02.07 / G03.05 / G03.09 | PASS scoped: owner-authorized MIT code/docs, brand reserved, four byte-verified OFL fonts, no models/binaries. No formal trademark clearance claimed. |
+| G03.04 / G08.01 | PASS: exact staged ZIP/source scan; private logs, raw demo/test media, internal prompts, personal paths and secrets excluded; authorized GIF only. |
+| G05.02–03 | PASS scoped: source-only CLI exact runtime tests; Linux 49/49, Windows 46 pass/3 symlink skips; hosted run #1 49/49. |
+| G05.07 | PASS scoped exception: manual-only CI prevents automatic private quota consumption, pinned actions, contents read, no persisted checkout credentials, 12-minute timeout; actual run verified. |
+| G05.11 | PASS claim boundary: no unsupported performance/security guarantees. |
+| G07.01–04 | RC6 SemVer source prerelease; exact commit/tag/ZIP SHA and readback are recorded in Release. Source archive CRC and manifest validated. |
+| G07.05 | N/A: source-only ZIP; no executable requiring code signing; checksum is not a signature. |
+| G07.07 | PASS: breaking immutable outputs, migration, tests, limitations, credits and checksum in release notes. |
+| G07.08 | PASS scoped CLI: clean hosted source checkout and native synthetic run; installer/upgrade/agent-host activation N/A to source-only package and not claimed. |
+| G07.10 / G10.04 | Owner-approved public ClipTrell source prerelease; publication readback required; no force-tag/historical alteration. |
+| G07.12 | Post-public verification: exact tag/commit, files, downloadable checksum and signed-out repository/release access. |
+| G08.02 | PASS: minimal CI read access, no leaked secrets. |
+| G08.05–07 | PASS within trusted-local scope: source/alias/concurrent write regressions, immutable outputs, no implicit cloud/media upload; archive models fail closed. Hostile parent-directory races and separate security audit not claimed. |
+| G08.10 | N/A: creative CLI not an agent-security runtime/sandbox or security certification. |
+| G09.02 | PASS scoped: actual core CLI flow, source and prior output preserved, cache reuse with fresh name. |
+| G10.01 / G10.03 | Scoped checklist and actual evidence; unqualified environments, models and broader production controls remain explicitly open. |
+
+Open P1/P2 preview work: mobile README render, broader lint/coverage/SBOM/dependency audits, security/branch policy settings subject to owner approval, external testers, Discussions/labels, website and Linktree, macOS/actual agent host activation, real speech/long media/editor/accessibility. No unsupported claim; review at 24/72 hours after public release.

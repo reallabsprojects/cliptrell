@@ -1,3 +1,13 @@
+## 2.0.0-rc.6 — scoped source prerelease
+
+### Breaking / Security
+- Immutable outputs even with legacy --overwrite; require fresh output names.
+- Read-only validated cache reuse; private logs, prompt history and raw test media excluded.
+- Trusted local project directories only; no sandbox guarantee.
+### Verified
+- Actual synthetic local caption render and 49 hosted Linux tests.
+- Windows 46 passed, 3 host-specific symlink fixture skips; local Linux 49/49.
+
 # Changelog
 
 ## 2.0.0-rc.2 (private candidate)
